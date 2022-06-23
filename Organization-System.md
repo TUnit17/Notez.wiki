@@ -10,6 +10,7 @@
 1. paper journals - planning
 1. paper journals - journaling
 1. Bible journal 
+1. ~~wordpress blog~~
 
 ## Goal
 1. simple
