@@ -7,7 +7,9 @@
 1. Tunit17 GitHub wiki
 1. leetcode.com submissions
 1. google spreadsheets
-1. paper journals 
+1. paper journals - planning
+1. paper journals - journaling
+1. Bible journal 
 
 ## Goal
 1. simple
