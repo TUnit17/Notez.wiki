@@ -15,5 +15,5 @@ Should I hoop on Saturday?
 * Will I feel better by Friday?
 
 ### How should I work on my 3?
-## How can I extend my range?
-## Should I go into the SBCC gym to practice today?
+* How can I extend my range?
+* Should I go into the SBCC gym to practice today?
