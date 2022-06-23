@@ -6,3 +6,5 @@
 1. read a book in bed
 1. take Melatonin 
 1. wake up at 6am 
+1. ~~QT~~
+1. LC 
