@@ -15,3 +15,5 @@
 1. simple
 1. shareable 
 1. update-able == ez to change 
+1. external brain
+1. mental puke = get it out of my system
