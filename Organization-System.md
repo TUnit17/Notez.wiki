@@ -5,3 +5,11 @@
 1. google drive
 1. gmail
 1. Tunit17 GitHub wiki
+1. leetcode.com submissions
+1. google spreadsheets
+1. paper journals 
+
+## Goal
+1. simple
+1. shareable 
+1. update-able == ez to change 
