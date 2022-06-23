@@ -6,7 +6,7 @@ Food in the fridge
 1. beef
 
 https://chowwithjao.com/recipes/14-gyudon.html
-1. how to the beef thinly?
+1. how to slice the beef thinly?
 
 
 https://chowwithjao.com/recipes/20-chinese-rib-soup.html
