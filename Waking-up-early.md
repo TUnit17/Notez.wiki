@@ -8,3 +8,6 @@
 1. wake up at 6am 
 1. ~~QT~~
 1. LC 
+1. journal
+1. take a walk
+1. eat breakfast
